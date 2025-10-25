@@ -1,0 +1,80 @@
+/* public/css/login.css */
+
+:root {
+    --color-primary: #4A00E0;
+    --color-secondary: #8E2DE2;
+    --color-light: #f8f9fa;
+    --color-dark: #343a40;
+    --color-text: #555;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Gradient yang sama dengan sidebar Anda,
+      diterapkan ke seluruh halaman login
+    */
+    background-image: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    /* Membuat konten (kartu login) berada di tengah */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 450px; /* Lebar maksimum kartu login */
+    border: none;
+    border-radius: 15px; /* Radius lebih besar agar modern */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    padding: 2.5rem; /* Padding lebih besar */
+    
+    /* Animasi sederhana saat muncul */
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-brand {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--color-dark);
+}
+
+.login-brand i {
+    color: var(--color-primary); /* Menggunakan warna primer untuk ikon */
+}
+
+.form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.25rem rgba(74, 0, 224, 0.25);
+}
+
+.btn-primary-gradient {
+    /* Tombol dengan gradient yang serasi */
+    background-image: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    border: none;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-gradient:hover {
+    opacity: 0.9;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
